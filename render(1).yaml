@@ -1,0 +1,17 @@
+# Render Blueprint — push this folder to GitHub, then: New > Blueprint > pick the repo
+services:
+  - type: web
+    name: shopkart
+    runtime: docker
+    plan: starter
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: SECRET
+        generateValue: true
+      - key: DATA_DIR
+        value: /var/data
+    disk:
+      name: shopkart-data
+      mountPath: /var/data
+      sizeGB: 1

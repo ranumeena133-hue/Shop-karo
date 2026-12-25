@@ -1,0 +1,8 @@
+{
+  "name": "shopkart-server",
+  "version": "2.3.1",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "private": true
+}
